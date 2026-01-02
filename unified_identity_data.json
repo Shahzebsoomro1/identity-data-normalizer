@@ -1,0 +1,122 @@
+[
+    {
+        "id": "1",
+        "full_name": "Leanne Graham",
+        "email": "sincere@april.biz",
+        "city": "Gwenborough",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716586"
+    },
+    {
+        "id": "2",
+        "full_name": "Ervin Howell",
+        "email": "shanna@melissa.tv",
+        "city": "Wisokyburgh",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716627"
+    },
+    {
+        "id": "3",
+        "full_name": "Clementine Bauch",
+        "email": "nathan@yesenia.net",
+        "city": "McKenziehaven",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716641"
+    },
+    {
+        "id": "4",
+        "full_name": "Patricia Lebsack",
+        "email": "julianne.oconner@kory.org",
+        "city": "South Elvis",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716651"
+    },
+    {
+        "id": "5",
+        "full_name": "Chelsey Dietrich",
+        "email": "lucio_hettinger@annie.ca",
+        "city": "Roscoeview",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716659"
+    },
+    {
+        "id": "6",
+        "full_name": "Mrs. Dennis Schulist",
+        "email": "karley_dach@jasper.info",
+        "city": "South Christy",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716669"
+    },
+    {
+        "id": "7",
+        "full_name": "Kurtis Weissnat",
+        "email": "telly.hoeger@billy.biz",
+        "city": "Howemouth",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716677"
+    },
+    {
+        "id": "8",
+        "full_name": "Nicholas Runolfsdottir V",
+        "email": "sherwood@rosamond.me",
+        "city": "Aliyaview",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716684"
+    },
+    {
+        "id": "9",
+        "full_name": "Glenna Reichert",
+        "email": "chaim_mcdermott@dana.io",
+        "city": "Bartholomebury",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716706"
+    },
+    {
+        "id": "10",
+        "full_name": "Clementina DuBuque",
+        "email": "rey.padberg@karina.biz",
+        "city": "Lebsackbury",
+        "source_system": "CRM_System_A",
+        "synced_at": "2026-01-02T20:59:16.716715"
+    },
+    {
+        "id": "9e6b4da8-b138-44ee-936f-05b5a9c90529",
+        "full_name": "Linnea Haapala",
+        "email": "linnea.haapala@example.com",
+        "city": "Orip\u00e4\u00e4",
+        "source_system": "HR_System_B",
+        "synced_at": "2026-01-02T20:59:18.261440"
+    },
+    {
+        "id": "aa4f7ee3-3599-4364-b327-4d96df549d66",
+        "full_name": "Humberto Soto",
+        "email": "humberto.soto@example.com",
+        "city": "Matatl\u00e1n",
+        "source_system": "HR_System_B",
+        "synced_at": "2026-01-02T20:59:18.261521"
+    },
+    {
+        "id": "c5ccbf4b-8993-476b-90dc-ab59e0e989c6",
+        "full_name": "Joshua Walker",
+        "email": "joshua.walker@example.com",
+        "city": "Hastings",
+        "source_system": "HR_System_B",
+        "synced_at": "2026-01-02T20:59:18.261555"
+    },
+    {
+        "id": "c0721563-45d1-4f1b-a6e2-0ac10457f461",
+        "full_name": "Ulrike Lucas",
+        "email": "ulrike.lucas@example.com",
+        "city": "Flawil",
+        "source_system": "HR_System_B",
+        "synced_at": "2026-01-02T20:59:18.261577"
+    },
+    {
+        "id": "f83b651a-2b8a-4bb2-af0c-c86f080e2aad",
+        "full_name": "Leo Sakala",
+        "email": "leo.sakala@example.com",
+        "city": "Honkajoki",
+        "source_system": "HR_System_B",
+        "synced_at": "2026-01-02T20:59:18.261603"
+    }
+]
